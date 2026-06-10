@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+output/
+data/splits/
+data/rust_triplets.jsonl
+.ipynb_checkpoints/
+.DS_Store
+
